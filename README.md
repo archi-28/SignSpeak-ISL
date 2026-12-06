@@ -1,4 +1,4 @@
-q# SignSpeak — Indian Sign Language to Text and Speech
+SignSpeak — Indian Sign Language to Text and Speech
 
 An educational, local Python prototype for isolated ISL word recognition. A webcam frame sequence is converted to normalized MediaPipe hand landmarks, a small scikit-learn classifier predicts one trained word, and optional offline `pyttsx3` speech speaks a stable result. This is not a complete ISL translator and does not claim coverage beyond the words represented in a user's training set.
 
