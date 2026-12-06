@@ -1,0 +1,6 @@
+camera_index: 0
+confidence_threshold: 0.20
+live_window_frames: 36
+stable_predictions_required: 3
+prediction_history: 5
+speech_enabled_by_default: true
